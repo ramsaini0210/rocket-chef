@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rocket-chef.onrender.com/sitemap.xml
